@@ -121,6 +121,14 @@ GitHub: [@srinivaskanamareddy4-source](https://github.com/srinivaskanamareddy4-s
 ---
 
 ⭐ If you find this project useful, consider giving it a star!
+
 ## 📸 Project Screenshots
 
-![AI Virtual Mouse Hand Tracking](hand_tracking.png)
+![AI Virtual Mouse](AI%20Virtual%20Mouse.png)
+
+![AI Virtual Mouse](AI%20Virtual%20Mouse1.png)
+
+![AI Virtual Mouse](AI%20Virtual%20Mouse2.png)
+
+![AI Virtual Mouse](AI%20Virtual%20Mouse3.png)
+
